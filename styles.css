@@ -422,6 +422,20 @@ h1, h2, .display-font {
   font-size: 0.83rem;
 }
 
+.credential-item-full {
+  grid-column: 1 / -1;
+}
+
+.credential-edu-list {
+  display: grid;
+  gap: 7px;
+}
+
+.credential-edu-entry + .credential-edu-entry {
+  padding-top: 7px;
+  border-top: 1px solid var(--border);
+}
+
 /* ---------- Impact Strip ---------- */
 .impact-strip {
   padding: 0 0 24px;
