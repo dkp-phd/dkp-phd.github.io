@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Engineering Projects | Dr. Deepak Kumar Pandey, PhD</title>
+  <meta name="description" content="CFD and FEA engineering case studies by Dr. Deepak Kumar Pandey, PhD — cavitation, bluff body hydrodynamics, HVAC blowers, bearings, gears, and microfluidics." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=JetBrains+Mono:wght@500;600;700&family=Source+Sans+3:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <nav class="navbar">
+    <div class="container nav-inner">
+      <a href="index.html" class="brand">
+        <span class="brand-mark">DP</span>
+        <span>Dr. Deepak K. Pandey</span>
+      </a>
+
+      <div class="nav-links" id="nav-links">
+        <a href="index.html">Home</a>
+        <a href="projects.html" class="active">Projects</a>
+        <a href="experience.html">Experience</a>
+        <a href="publications.html">Publications</a>
+        <a href="skills.html">Skills &amp; V&amp;V</a>
+        <a href="contact.html">Contact</a>
+      </div>
+
+      <div class="nav-actions">
+        <button class="icon-btn" id="theme-toggle" type="button" aria-label="Toggle dark mode">☾</button>
+        <a href="contact.html" class="btn btn-primary btn-sm">Collaborate</a>
+        <button class="icon-btn hamburger" id="menu-toggle" type="button" aria-label="Toggle navigation">☰</button>
+      </div>
+    </div>
+  </nav>
+
+  <main>
+    <header class="page-header">
+      <div class="container">
+        <div class="section-kicker">Engineering Portfolio</div>
+        <h1>Simulation &amp; Design Case Studies</h1>
+        <p>Click any project card to inspect full numerical parameters, GCI verification metrics, outcomes, and full-resolution CFD/FEA visualizations.</p>
+      </div>
+    </header>
+
+    <section class="section">
+      <div class="container">
+        <div class="filter-bar">
+          <div class="filter-tabs" role="tablist" aria-label="Filter projects">
+            <button class="filter-btn active" data-project-filter="all" type="button">All Projects (6)</button>
+            <button class="filter-btn" data-project-filter="multiphase" type="button">Multiphase &amp; Hydrodynamics</button>
+            <button class="filter-btn" data-project-filter="rotating" type="button">Rotating Machinery</button>
+            <button class="filter-btn" data-project-filter="fea" type="button">Structural &amp; Failure FEA</button>
+          </div>
+        </div>
+
+        <div class="projects-grid">
+          <!-- Project 1 -->
+          <article class="project-card" data-category="multiphase">
+            <div class="project-thumb" data-open-case="cavitation">
+              <img src="assets/img/cavitation-vof.jpg" alt="Cavitation-induced droplet breakage VOF simulation contours" loading="lazy" />
+              <span class="project-badge">Multiphase VOF-DNS</span>
+            </div>
+            <div class="project-body">
+              <h3>Cavitation-Induced Droplet Breakage</h3>
+              <p>Transient compressible VOF simulation at 0.25 µm resolution capturing cavity collapse shockwaves, &gt;100 m/s micro-jets, and droplet fragmentation thresholds.</p>
+              <div class="metric-tags">
+                <span class="tag tag-accent">60 MPa Spike</span>
+                <span class="tag">GCI 1.2%</span>
+                <span class="tag">4M Cells</span>
+              </div>
+              <div class="project-footer">
+                <span class="tag">OpenFOAM</span>
+                <button class="btn-link" data-open-case="cavitation" type="button">View Case Study →</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 2 -->
+          <article class="project-card" data-category="multiphase">
+            <div class="project-thumb" data-open-case="bluffbody">
+              <img src="assets/img/sphere-dns.png" alt="3D CFD visualization of bluff body hydrodynamics in water" loading="lazy" />
+              <span class="project-badge">3D IDDES Hydrodynamics</span>
+            </div>
+            <div class="project-body">
+              <h3>Bluff Body Hydrodynamics &amp; Water Impact</h3>
+              <p>Full 3D Digital Twin using SST k–ω IDDES to map vortex shedding, stagnation zones, cavitation inception, and residence time across submerged geometries.</p>
+              <div class="metric-tags">
+                <span class="tag tag-accent">−25% Design Cycle</span>
+                <span class="tag">GCI 1.5%</span>
+                <span class="tag">4.5M Cells</span>
+              </div>
+              <div class="project-footer">
+                <span class="tag">Physics of Fluids</span>
+                <button class="btn-link" data-open-case="bluffbody" type="button">View Case Study →</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 3 -->
+          <article class="project-card" data-category="rotating">
+            <div class="project-thumb" data-open-case="blower">
+              <img src="assets/img/blower-cfd.jpg" alt="HVAC blower velocity contours showing discharge uniformity" loading="lazy" />
+              <span class="project-badge">Sliding Mesh &amp; MRF CFD</span>
+            </div>
+            <div class="project-body">
+              <h3>HVAC Blower Flow &amp; Clearance Optimization</h3>
+              <p>30M-cell polyhedral mesh resolving thin blade–housing clearances to eliminate internal dead zones, reduce acoustic noise, and boost uniform airflow.</p>
+              <div class="metric-tags">
+                <span class="tag tag-accent">+20% Uniformity</span>
+                <span class="tag">−10% Recirculation</span>
+                <span class="tag">30M Cells</span>
+              </div>
+              <div class="project-footer">
+                <span class="tag">ANSYS Fluent</span>
+                <button class="btn-link" data-open-case="blower" type="button">View Case Study →</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 4 -->
+          <article class="project-card" data-category="fea rotating">
+            <div class="project-thumb" data-open-case="fan">
+              <img src="assets/img/ceiling-fan.png" alt="Ceiling fan exploded assembly and bearing housing compliance study" loading="lazy" />
+              <span class="project-badge">Structural FEA &amp; Vibration</span>
+            </div>
+            <div class="project-body">
+              <h3>Ceiling Fan Bearing Failure &amp; Vibration Study</h3>
+              <p>Forensic FEA and vibrometer testing linking housing compliance to shaft misalignment; rib and weld redesign stiffened covers and cut stresses up to 48%.</p>
+              <div class="metric-tags">
+                <span class="tag tag-accent">1.5× Bearing Life</span>
+                <span class="tag">−48% Cover Stress</span>
+                <span class="tag">&lt;2% Test Error</span>
+              </div>
+              <div class="project-footer">
+                <span class="tag">IMechE Part J</span>
+                <button class="btn-link" data-open-case="fan" type="button">View Case Study →</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 5 -->
+          <article class="project-card" data-category="fea">
+            <div class="project-thumb" data-open-case="gear">
+              <img src="assets/img/gear-fea.png" alt="Gear-pinion contact stress and directional deformation FEA" loading="lazy" />
+              <span class="project-badge">Nonlinear Contact FEA</span>
+            </div>
+            <div class="project-body">
+              <h3>Gear–Pinion Contact Stress &amp; Failure Analysis</h3>
+              <p>Nonlinear 3D contact simulation under 18.2 kN axial thrust isolating edge loading and misalignment in a Kraft paper plant helical reduction gearbox.</p>
+              <div class="metric-tags">
+                <span class="tag tag-accent">−31% Contact Stress</span>
+                <span class="tag">18.2 kN Thrust</span>
+              </div>
+              <div class="project-footer">
+                <span class="tag">Applied Sciences</span>
+                <button class="btn-link" data-open-case="gear" type="button">View Case Study →</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 6 -->
+          <article class="project-card" data-category="multiphase fea">
+            <div class="project-thumb" data-open-case="fluidics" style="background: linear-gradient(135deg, #16243b, #244b9b); display:grid; place-items:center; padding:18px;">
+              <svg viewBox="0 0 320 170" width="100%" height="100%" aria-hidden="true">
+                <defs>
+                  <linearGradient id="chGrad" x1="0" y1="0" x2="1" y2="0">
+                    <stop offset="0%" stop-color="#60a5fa" />
+                    <stop offset="55%" stop-color="#f59e0b" />
+                    <stop offset="100%" stop-color="#fbbf24" />
+                  </linearGradient>
+                </defs>
+                <rect x="8" y="8" width="304" height="154" rx="10" fill="none" stroke="rgba(255,255,255,0.22)" stroke-dasharray="4 4" />
+                <path d="M24 85 H115 L155 45 H290 M115 85 H290 M115 85 L155 125 H290" fill="none" stroke="url(#chGrad)" stroke-width="10" stroke-linecap="round" stroke-linejoin="round" />
+                <circle cx="115" cy="85" r="7" fill="#ffffff" />
+                <circle cx="195" cy="45" r="4" fill="#60a5fa" />
+                <circle cx="220" cy="85" r="4" fill="#fbbf24" />
+                <circle cx="245" cy="125" r="4" fill="#fbbf24" />
+                <text x="24" y="30" fill="#dbeafe" font-family="monospace" font-size="11">MULTICHANNEL VOF PRINTHEAD</text>
+                <text x="24" y="150" fill="#e2e8f0" font-family="monospace" font-size="10">Pfizer INDovation IP Grant 2026 · 3-Prototype Convergence</text>
+              </svg>
+              <span class="project-badge">Fluidics &amp; Rail CAE</span>
+            </div>
+            <div class="project-body">
+              <h3>Bio-Printer Fluidics &amp; Heavy-Haul Rail FEA</h3>
+              <p>Unsteady VOF optimization of multichannel bio-printer printheads (Pfizer INDovation IP grant) alongside 3D FEA verification of heavy-haul rail fastenings.</p>
+              <div class="metric-tags">
+                <span class="tag tag-accent">Pfizer IP Grant</span>
+                <span class="tag">3 Prototypes</span>
+                <span class="tag">Global Clients</span>
+              </div>
+              <div class="project-footer">
+                <span class="tag">ANSYS VOF &amp; FEA</span>
+                <button class="btn-link" data-open-case="fluidics" type="button">View Case Study →</button>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container footer-inner">
+      <span>© 2026 Dr. Deepak Kumar Pandey, PhD · Chartered Engineer (IEI)</span>
+      <div class="footer-links">
+        <a href="index.html">Home</a>
+        <a href="projects.html">Projects</a>
+        <a href="experience.html">Experience</a>
+        <a href="publications.html">Publications</a>
+        <a href="skills.html">Skills</a>
+        <a href="contact.html">Contact</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Case Study Modal -->
+  <div class="modal-backdrop" id="case-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="modal">
+      <div class="modal-head">
+        <div>
+          <span class="tag tag-accent" id="modal-badge" style="margin-bottom:6px;"></span>
+          <h3 id="modal-title">Case Study</h3>
+        </div>
+        <button class="modal-close" id="modal-close" type="button" aria-label="Close modal">×</button>
+      </div>
+      <div class="modal-body" id="modal-body"></div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
